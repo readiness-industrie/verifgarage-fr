@@ -1,0 +1,24 @@
+# VérifGarage
+
+> En une photo, un comparatif auto.
+
+Site officiel : https://verifgarage.fr (application : https://verif-garage.apps.grok.bot)
+
+VérifGarage est un service français en ligne permettant aux particuliers de vérifier objectivement, à partir d'une simple photo ou d'un PDF, un devis de garage, une facture automobile ou un bilan de contrôle technique.
+
+## Véhicules couverts
+Voitures, utilitaires, motos, scooters, camping-cars, poids lourds, vélos et trottinettes électriques.
+
+## Tarifs (sans abonnement)
+- Aperçu gratuit (0 €) : jauge globale situant le montant par rapport aux repères régionaux.
+- Rapport détaillé (4,90 €) : analyse ligne par ligne et comparatif régional.
+- Dossier complet (9,90 €) : comparaison de 2 devis et analyse complète.
+
+## Sources et couverture
+- 13 régions métropolitaines françaises (repères basés sur le Baromètre idGarages 2026).
+- Contrôle technique : nomenclature officielle UTAC-OTC / Service-Public.fr.
+- 78 garages et centres de contrôle technique réels recommandés en France.
+
+## Confidentialité et cadre légal
+- Aucun stockage de photos, de noms ou de plaques d'immatriculation.
+- VérifGarage est un outil pédagogique et indicatif : il n'est ni avocat ni expert automobile.
